@@ -5,8 +5,7 @@
 
 📫 How to reach me ...
 
-[LinkedIn](https://www.linkedin.com/in/leonie-marlen-bolt-481326274/)  
-or on [karriere.at](https://www.karriere.at)!
+[LinkedIn](https://www.linkedin.com/in/leonie-marlen-bolt-481326274/) or on [karriere.at](https://www.karriere.at)!
 
 <!--
 leoniebolt/leoniebolt is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
