@@ -3,7 +3,7 @@
 - 🌱 I have degree in mechatronics/robotics and in robotics engineering.
 - 💞️ I’m looking for work in automation or in the field or search and rescure robotics :D
 
-<!-- 📫 How to reach me ...>
+-- 📫 How to reach me ...
 LinkedIn (https://www.linkedin.com/in/leonie-marlen-bolt-481326274/) or Karriere!
 
 <!--
