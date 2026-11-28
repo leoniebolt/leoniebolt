@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @leoniebolt
 - 👀 I’m interested in mobile robotics and autonomous systems.
-- 🌱 I’m currently in my master's degree for robotics engineering.
-- 💞️ I’m looking to collaborate on robotics projects :D
+- 🌱 I have degree in mechatronics/robotics and in robotics engineering.
+- 💞️ I’m looking for work in automation or in the field or search and rescure robotics :D
 
 <!-- 📫 How to reach me ...>
-
+LinkedIn (https://www.linkedin.com/in/leonie-marlen-bolt-481326274/) or Karriere!
 
 <!--
 leoniebolt/leoniebolt is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
