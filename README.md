@@ -6,6 +6,7 @@
 -- 📫 How to reach me ...
 
 LinkedIn (https://www.linkedin.com/in/leonie-marlen-bolt-481326274/) 
+
 or on karriere.at!
 
 <!--
